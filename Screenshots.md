@@ -30,3 +30,6 @@
 
 ## ND2012 - Matched Types
 ![image](https://github.com/user-attachments/assets/227166d4-8e6e-45ed-b170-d85f219f304e)
+
+## Dead Methods
+![image](https://github.com/user-attachments/assets/b96f980d-9627-46ef-905b-29d121db8420)

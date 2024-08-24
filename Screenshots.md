@@ -1,0 +1,20 @@
+## Targeting Out-of-Support .NET Core
+![image](https://github.com/user-attachments/assets/7961392f-b9ba-4184-9ac7-99eebb9ea328)
+
+## NuGet Packages with Vulnerabilities
+![image](https://github.com/user-attachments/assets/ddb36cba-a5cc-4eec-9803-97a178c93261)
+
+## NDepend Getting Started
+![image](https://github.com/user-attachments/assets/80dbffda-5465-4469-969e-a7084b7c1368)
+
+## NDepend Report
+![image](https://github.com/user-attachments/assets/34593ff1-e16e-4f59-bdae-383311866038)
+
+## Application Metrics
+![image](https://github.com/user-attachments/assets/ee7a139b-7cb7-4a38-bf29-8477880e8fa1)
+
+## Application Statistics
+![image](https://github.com/user-attachments/assets/c9e8dd8d-f48e-4c46-8a91-9abc7263b1a4)
+
+## OOP Violation
+![image](https://github.com/user-attachments/assets/dda83762-ebeb-4449-8fb3-2581036dd2e4)

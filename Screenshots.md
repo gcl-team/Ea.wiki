@@ -18,3 +18,9 @@
 
 ## OOP Violation
 ![image](https://github.com/user-attachments/assets/dda83762-ebeb-4449-8fb3-2581036dd2e4)
+
+## NDepend Beginner
+![image](https://github.com/user-attachments/assets/6628e0a9-23c8-47f0-be75-1d7d54d28c9e)
+
+## Dashboard
+![image](https://github.com/user-attachments/assets/2ae150b9-8993-4668-837c-17dac90d5399)

@@ -4,6 +4,9 @@
 ## NuGet Packages with Vulnerabilities
 ![image](https://github.com/user-attachments/assets/ddb36cba-a5cc-4eec-9803-97a178c93261)
 
+## NuGet System.Drawing.Common Outdated
+![image](https://github.com/user-attachments/assets/d87cc545-590d-47c5-a711-a415ebacfe92)
+
 ## NDepend Getting Started
 ![image](https://github.com/user-attachments/assets/80dbffda-5465-4469-969e-a7084b7c1368)
 

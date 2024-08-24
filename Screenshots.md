@@ -33,3 +33,6 @@
 
 ## Dead Methods
 ![image](https://github.com/user-attachments/assets/b96f980d-9627-46ef-905b-29d121db8420)
+
+## Bottom-Right Popup (with trends!)
+![image](https://github.com/user-attachments/assets/88b6c098-05f1-4670-8522-42c1198e613c)

@@ -49,3 +49,7 @@
 
 ## Changes since Baseline
 ![image](https://github.com/user-attachments/assets/8b020605-d0c2-45c6-9197-c0b0239c5a26)
+
+# Solving Distribition Class Names
+## Issues
+![image](https://github.com/user-attachments/assets/ec8aea24-34e7-42c2-ae87-2cc84374424c)

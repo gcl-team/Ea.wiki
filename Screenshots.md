@@ -40,8 +40,9 @@
 ## Bottom-Right Popup (with trends!)
 ![image](https://github.com/user-attachments/assets/88b6c098-05f1-4670-8522-42c1198e613c)
 
-## Dashboard (After Migrated to .NET 8)
+# After Migrated to .NET 8
+## Dashboard
 ![image](https://github.com/user-attachments/assets/5e0901b3-2203-48c9-998c-efdde6e1b662)
 
 ## Issues
-![image](https://github.com/user-attachments/assets/d40b5331-ba75-465c-b373-3b6023a86a27)
+![image](https://github.com/user-attachments/assets/91bc5a3c-1bf4-4403-835f-50a77361b163)

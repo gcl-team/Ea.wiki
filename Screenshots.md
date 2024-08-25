@@ -59,3 +59,6 @@
 
 ## B Rate
 ![image](https://github.com/user-attachments/assets/1b6d5082-e67d-4b0b-8b88-c6198e292a91)
+
+## Code Metrics View
+![image](https://github.com/user-attachments/assets/6f237f4e-cc5c-45e8-8010-f1d09de5eabf)

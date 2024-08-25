@@ -39,3 +39,6 @@
 
 ## Bottom-Right Popup (with trends!)
 ![image](https://github.com/user-attachments/assets/88b6c098-05f1-4670-8522-42c1198e613c)
+
+## Dashboard (After Migrated to .NET 8)
+![image](https://github.com/user-attachments/assets/5e0901b3-2203-48c9-998c-efdde6e1b662)

@@ -53,3 +53,9 @@
 # Solving Distribition Class Names
 ## Issues
 ![image](https://github.com/user-attachments/assets/ec8aea24-34e7-42c2-ae87-2cc84374424c)
+
+## Trends
+![image](https://github.com/user-attachments/assets/4965e63d-e0c1-4a3f-96ae-98a30a0a7d0b)
+
+## B Rate
+![image](https://github.com/user-attachments/assets/1b6d5082-e67d-4b0b-8b88-c6198e292a91)

@@ -62,3 +62,10 @@
 
 ## Code Metrics View
 ![image](https://github.com/user-attachments/assets/6f237f4e-cc5c-45e8-8010-f1d09de5eabf)
+
+# As of 29th August 2024
+## Trends
+![image](https://github.com/user-attachments/assets/14936450-7f5a-42ec-a009-ef620b890be9)
+
+## Issue (CDF vs Cdf)
+![image](https://github.com/user-attachments/assets/3d1aba98-5700-4884-82b1-e00f4e597c74)

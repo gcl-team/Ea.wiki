@@ -69,3 +69,7 @@
 
 ## Issue (CDF vs Cdf)
 ![image](https://github.com/user-attachments/assets/3d1aba98-5700-4884-82b1-e00f4e597c74)
+
+# After Refactoring All Distributions
+## Dashboard
+![image](https://github.com/user-attachments/assets/d64a073a-fb57-4fe2-bc7f-be40f3253a66)

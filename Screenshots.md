@@ -73,3 +73,5 @@
 # After Refactoring All Distributions
 ## Dashboard
 ![image](https://github.com/user-attachments/assets/d64a073a-fb57-4fe2-bc7f-be40f3253a66)
+
+![image](https://github.com/user-attachments/assets/af3885b8-bc81-44eb-ba5f-5c1da9f93d54)

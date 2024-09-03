@@ -60,6 +60,9 @@
 ## B Rate
 ![image](https://github.com/user-attachments/assets/1b6d5082-e67d-4b0b-8b88-c6198e292a91)
 
+## Code Dependency
+![image](https://github.com/user-attachments/assets/af3885b8-bc81-44eb-ba5f-5c1da9f93d54)
+
 ## Code Metrics View
 ![image](https://github.com/user-attachments/assets/6f237f4e-cc5c-45e8-8010-f1d09de5eabf)
 
@@ -73,5 +76,3 @@
 # After Refactoring All Distributions
 ## Dashboard
 ![image](https://github.com/user-attachments/assets/d64a073a-fb57-4fe2-bc7f-be40f3253a66)
-
-![image](https://github.com/user-attachments/assets/af3885b8-bc81-44eb-ba5f-5c1da9f93d54)

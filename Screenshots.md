@@ -80,3 +80,10 @@
 # After Migrating New Codes to Ea
 ## Dashboard
 ![image](https://github.com/user-attachments/assets/5108fdee-ddc1-4b25-bf05-b4eb6b566c15)
+
+## Code Dependency
+![image](https://github.com/user-attachments/assets/05224b51-5c37-46c3-9d27-222ebbe51f08)
+
+## Code Metrics View
+![image](https://github.com/user-attachments/assets/fe2e2579-4c8f-4031-87b8-8b5d3ca639d7)
+

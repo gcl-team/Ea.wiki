@@ -95,3 +95,21 @@ For simple random number generation in games, simulations, and other non-securit
 
 ## Using private get
 ![image](https://github.com/user-attachments/assets/644b6c03-f696-40be-8667-261acd61ab57)
+
+## Base Class Suffix
+![image](https://github.com/user-attachments/assets/8a43e427-c292-4be5-8546-ca3992dfc677)
+
+## Static Field Naming Convention
+![image](https://github.com/user-attachments/assets/b5f73375-2e0e-4719-bac0-6a185fc21d10)
+
+## Method Recommend to be Static because Not Using Instance Members
+![image](https://github.com/user-attachments/assets/3c18dab7-c5af-4dbd-bb5e-510e0b79708a)
+
+## Empty Interface Usage (Anti-Pattern)
+![image](https://github.com/user-attachments/assets/3b22c4df-6b25-4cbc-b26e-b1aaf18375f7)
+
+## Dashboard after Removing Most Medium Issues
+![image](https://github.com/user-attachments/assets/1a7fbc5f-93af-4beb-a8cd-182dc18848d3)
+
+## Code Metrics View (Cyclomatic Complexity)
+![image](https://github.com/user-attachments/assets/d009a5ef-3083-4c24-b8fa-8ba2f06118d1)

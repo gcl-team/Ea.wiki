@@ -76,3 +76,7 @@
 # After Refactoring All Distributions
 ## Dashboard
 ![image](https://github.com/user-attachments/assets/d64a073a-fb57-4fe2-bc7f-be40f3253a66)
+
+# After Migrating New Codes to Ea
+## Dashboard
+![image](https://github.com/user-attachments/assets/5108fdee-ddc1-4b25-bf05-b4eb6b566c15)

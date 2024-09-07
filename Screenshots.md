@@ -93,6 +93,9 @@
 For simple random number generation in games, simulations, and other non-security-related applications, `System.Random` is fine. In addition, if we are running a simulation where the outcome doesn’t have security implications, `System.Random` is typically good enough.
 ![image](https://github.com/user-attachments/assets/61680765-8d77-4c3f-bbf7-9fa4e069aaca)
 
+## CODE_ANALYSIS
+![image](https://github.com/user-attachments/assets/041636ab-9c08-4094-b1b4-b8dca785ca55)
+
 ## Using private get
 ![image](https://github.com/user-attachments/assets/644b6c03-f696-40be-8667-261acd61ab57)
 

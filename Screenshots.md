@@ -87,3 +87,8 @@
 ## Code Metrics View
 ![image](https://github.com/user-attachments/assets/fe2e2579-4c8f-4031-87b8-8b5d3ca639d7)
 
+## Suppress Issue for System.Random
+`System.Random` in C# is not suitable for cryptographic or security-sensitive purposes because it is not a cryptographically secure random number generator (CSPRNG). It's designed for general random number generation but not for scenarios where security is critical (e.g., generating tokens, passwords, encryption keys).
+
+For simple random number generation in games, simulations, and other non-security-related applications, `System.Random` is fine. In addition, if we are running a simulation where the outcome doesn’t have security implications, `System.Random` is typically good enough.
+![image](https://github.com/user-attachments/assets/61680765-8d77-4c3f-bbf7-9fa4e069aaca)

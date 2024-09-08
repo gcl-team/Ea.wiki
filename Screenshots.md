@@ -131,5 +131,4 @@ For simple random number generation in games, simulations, and other non-securit
 ![image](https://github.com/user-attachments/assets/db30f2aa-6fe1-44ff-a8cb-ca51775f1f95)
 
 ## Failure of Downloading from GitHub
-![image](https://github.com/user-attachments/assets/c7758931-6c95-4fba-9cbc-b42b5ce5d2a5)
-
+![image](https://github.com/user-attachments/assets/abbc6686-b2f5-4293-854c-6c77d62e54f5)

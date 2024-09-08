@@ -118,8 +118,11 @@ For simple random number generation in games, simulations, and other non-securit
 ![image](https://github.com/user-attachments/assets/d009a5ef-3083-4c24-b8fa-8ba2f06118d1)
 
 # GitHub Action Setup
-## Latest Dashboard
+## Latest Dashboard (Upper Part)
 ![image](https://github.com/user-attachments/assets/623234f8-4ca7-4f63-a081-010413d21c38)
+
+## Latest Dashboard (Bottom Part)
+![image](https://github.com/user-attachments/assets/b251a945-3fd8-414b-8424-9739d487b670)
 
 ## License Activation
 ![image](https://github.com/user-attachments/assets/af03d83f-bac2-470e-8ae8-f64f0bcadd9a)

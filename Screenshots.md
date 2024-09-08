@@ -118,5 +118,18 @@ For simple random number generation in games, simulations, and other non-securit
 ![image](https://github.com/user-attachments/assets/d009a5ef-3083-4c24-b8fa-8ba2f06118d1)
 
 # GitHub Action Setup
+## Latest Dashboard
+![image](https://github.com/user-attachments/assets/623234f8-4ca7-4f63-a081-010413d21c38)
+
 ## License Activation
 ![image](https://github.com/user-attachments/assets/af03d83f-bac2-470e-8ae8-f64f0bcadd9a)
+
+## Setup PAT
+![image](https://github.com/user-attachments/assets/f3cb0a5d-a0be-451a-8844-505f742b6647)
+
+## Download Results from GitHub on VS2022
+![image](https://github.com/user-attachments/assets/db30f2aa-6fe1-44ff-a8cb-ca51775f1f95)
+
+## Failure of Downloading from GitHub
+![image](https://github.com/user-attachments/assets/c7758931-6c95-4fba-9cbc-b42b5ce5d2a5)
+

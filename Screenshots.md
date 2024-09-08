@@ -116,3 +116,7 @@ For simple random number generation in games, simulations, and other non-securit
 
 ## Code Metrics View (Cyclomatic Complexity)
 ![image](https://github.com/user-attachments/assets/d009a5ef-3083-4c24-b8fa-8ba2f06118d1)
+
+# GitHub Action Setup
+## License Activation
+![image](https://github.com/user-attachments/assets/af03d83f-bac2-470e-8ae8-f64f0bcadd9a)

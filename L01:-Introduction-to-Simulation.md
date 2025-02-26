@@ -44,3 +44,47 @@ In our fast-food restaurant example, the events might be a customer arriving, a 
 | Event-Driven	| The simulation is driven by the occurrence of events. |
 | State Changes	| The state of the system changes only at the time of events. |
 
+# 1.4 Simulation Table
+
+Sometimes, we want to understand the overall performance of a system, not just what happens in a single, specific scenario. To do this, we run the simulation many times, each time with slightly different inputs, and then look at the average results. Think of it like running the fast-food restaurant for many different lunch rushes to see how it performs on average.
+
+To organise these multiple simulation runs, we use a simulation table that focuses on the inputs and outputs of each run. This table helps us understand how different factors affect the system's overall performance.
+
+Here's how it works:
+
+1. **Identify the Inputs**: First, we need to decide which factors we want to vary in our simulation. These are the inputs to the simulation. In our fast-food restaurant, inputs might be:
+
+   * Average Customer Arrival Rate: How many customers arrive per hour, on average?
+   * Average Service Time: How long does it take to serve each customer, on average?
+   * Number of Servers: How many employees are working at the ordering stations?
+
+2. **Identify the Response (Output)**: Next, we need to decide what we want to measure as the output of the simulation. This is the response that we're interested in. In our restaurant, the response might be:
+
+   * Average Customer Waiting Time: How long do customers have to wait in line, on average?
+   * Throughput (Customers Served Per Hour): How many customers can the restaurant serve per hour?
+   * Server Utilisation: How busy are the servers, on average?
+
+3. **Create the Simulation Table**: Now, we create a table to organise our simulation runs. The table will have these columns:
+
+   * Repetition (i): A number representing each individual run of the simulation.
+   * Input 1, Input 2, ...: Columns for each of the inputs that we're varying.
+   * Response (y): A column for the output that we're measuring.
+
+4. **Run the Simulation Multiple Times**: For each row in the table (each repetition), we do the following:
+
+   * Choose Input Values: We select the values for the inputs for that repetition. We might choose these values randomly from a range, or we might systematically vary them to see how they affect the response.
+   * Run the Simulation: We run the simulation with those input values.
+   * Record the Response: We record the value of the response that we measured from that simulation run.
+
+5. **Analyse the Results**: After we have run the simulation for many repetitions, we can analyse the results to see how the inputs affect the response. For example, we can calculate the average response and see how it changes as we vary the inputs. We can also use statistical methods to estimate the uncertainty in our results.
+
+For example, our simulation table might look something like this:
+
+Repetition (i) | Avg. Arrival Rate (customers/hour) | Avg. Service Time (minutes) | Avg. Waiting Time (minutes)
+-- | -- | -- | --
+1 | 12 | 3 | 2.5
+2 | 15 | 3 | 4.1
+3 | 10 | 2.5 | 1.8
+... | ... | ... | ...
+
+By analysing this table, we can learn how the average arrival rate and service time affect the average waiting time in the restaurant. This information can help us make better decisions about staffing levels, ordering processes, and other factors that affect the restaurant performance.

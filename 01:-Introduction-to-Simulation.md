@@ -1,0 +1,46 @@
+In computer science, we are learning to build and analyse complex systems. But how do we know if our design will work effectively before we spend months building it? How do we test different algorithms under various conditions without crashing a real system? The answer is simulation. 
+
+Simulation is like a virtual laboratory where you can experiment with different scenarios, test our ideas, and predict the behaviour of our systems without the real-world consequences. It is used to design efficient computer networks, optimise traffic flow on the internet, and even model the spread of viruses. By learning about simulation, we will gain a powerful tool for understanding and improving the world around us.
+
+# 1.1 Simulation
+
+Simulation is the process of imitating how a real-world process or system operates over time. Simulation involves creating an artificial history of a system and then observing that history. By analysing this artificial history, we can draw conclusions about the behaviour and characteristics of the real system.
+
+While simulation is often used to study real-world systems, it's more accurate to say that simulation is about studying any system where you can define rules and relationships, whether that system exists in the real world or is purely theoretical or hypothetical.
+While an RPG with auto-play does create an artificial history by playing the game on its own, it's usually not a good example of a simulation in the scientific sense. The main reason is that RPGs are heavily stylised and designed for entertainment, not to accurately represent a specific real-world system. There's also no real-world data to validate whether the auto-play's behaviour is accurate. The artificial history is mainly for progressing through the game's narrative and character development. However, if you were to use the auto-play mode to rigorously study the AI's decision-making process, then it could be considered a simulation environment for the AI itself, but even then, the focus is on understanding the AI, not a broader real-world process.
+
+A customer queue in a fast food restaurant is a great example of a real-world system. A real-world system is simply a collection of interacting components that work together to achieve a specific purpose. In the case of the restaurant queue, the components are the customers, servers, and the queue itself, and the purpose is to serve customers efficiently. We can then use simulation to study how those components interact and to optimise the system to improve things like customer waiting times.
+
+# 1.2 Models
+
+The way a system behaves as time passes is studied by building a simulation model. This model consists of a set of assumptions about how the system operates. These assumptions are expressed as mathematical, logical, or symbolic relationships between the entities (the objects of interest) within the system. So, in the restaurant, customers and servers are entities, and the relationships are things like customers arriving, ordering food from the servers, and then the servers preparing the food.
+
+Once developed and validated (checked to make sure it's accurate), the model can be used to explore a variety of "what if" questions about the real-world system. We can simulate potential changes to the system to predict their impact on performance. For example, in our fast food restaurant example, we can explore the following questions:
+* What if we hire one more server?
+* What if we change the restaurant layout to improve customer flow?
+* What if we implement a new ordering system that reduces the service time by 10%?
+
+The "impact on performance" is how those changes affect things we care about, like how long customers have to wait, how many customers we can serve per hour, and how busy the staff are. So, we can use the simulation to see if hiring more staff would actually reduce waiting times enough to justify the cost, or if a self-service kiosk would speed things up overall.
+
+Simulation can also be used to study systems that are still in the design phase, before they are actually built. Using simulation to plan the layout of the restaurant is a great example of how it's used in the design phase. We can test different layout options in the simulation to see which one leads to the best customer flow and the shortest waiting times, before we even start building the restaurant.
+
+So, simulation modelling is valuable both as an analysis tool for predicting the effects of changes to existing systems and as a design tool for predicting the performance of new systems under different conditions.
+
+In some cases, we can create a model that is simple enough to be solved using mathematical methods. Such solutions might involve techniques from calculus, probability theory, or algebra. The solution typically consists of one or more numerical values, called measures of performance of the system. Examples include average response time, throughput, and utilisation.
+ 
+However, many real-world systems are so complex that their models are virtually impossible to solve mathematically. In these cases, we can use computer-based simulation to imitate the system's behaviour over time. During the simulation, data is collected as if we were observing the real system. This simulation-generated data is then used to estimate the measures of performance of the system.
+
+# 1.3 Discrete Event Simulation (DES)
+
+There are many different ways to build a simulation model. One of the most common and powerful techniques is called discrete-event simulation (DES). It's particularly well-suited for modelling systems where things happen at specific points in time.
+
+In discrete-event simulation, we focus on the events that change the state of the system. Think of it like a series of snapshots, where each snapshot is taken only when something significant happens. The simulation then jumps from one event to the next, tracking how the system changes over time.
+
+In our fast-food restaurant example, the events might be a customer arriving, a customer placing an order, a server completing an order, or a customer leaving. The simulation would focus on these events and how they affect the queue length, waiting times, and other performance metrics.
+
+| Key Characteristics of DES | |
+| ---- | ---- |
+| Discrete Time	| Time is not continuous; the simulation progresses in discrete steps, triggered by events. |
+| Event-Driven	| The simulation is driven by the occurrence of events. |
+| State Changes	| The state of the system changes only at the time of events. |
+

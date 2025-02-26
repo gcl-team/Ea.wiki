@@ -88,3 +88,20 @@ Repetition (i) | Avg. Arrival Rate (customers/hour) | Avg. Service Time (minutes
 ... | ... | ... | ...
 
 By analysing this table, we can learn how the average arrival rate and service time affect the average waiting time in the restaurant. This information can help us make better decisions about staffing levels, ordering processes, and other factors that affect the restaurant performance.
+
+# 1.5 Queueing Systems
+
+Now that we know how to organise a simulation using a simulation table, let's start applying these concepts to a specific type of system: queuing systems.
+
+A queue is simply a waiting line. We encounter queues every day – waiting in line at a fast-food restaurant, waiting for a bus, or waiting for a web page to load. Every queuing system has a few key components:
+* Jobs: These are the things that need service, for example the customers;
+* Servers: These are the resources that provide the service, for example the cashiers;
+* The Queue Itself: The waiting line where customers wait for service.
+
+We can also describe a queuing system in more formal terms:
+* **Arrival Process**: How do customers arrive? Do they arrive randomly, or in batches?
+* **Service Time**: How long does it take to serve each customer?
+* **Number of Servers**: How many servers are available?
+* **Queue Discipline**: What's the order in which customers are served (e.g., first-come, first-served, priority-based)?
+
+By understanding these key components and characteristics, we can build a simulation model of the queuing system and use it to analyze its performance.
